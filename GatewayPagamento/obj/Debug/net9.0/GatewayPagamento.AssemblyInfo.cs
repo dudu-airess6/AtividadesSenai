@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GatewayPagamento")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6d524be411dcc58e397e59abe480eb4794e1feb4")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+397a1cb40d7b2e3597ae5f09c13959d967e07dcb")]
 [assembly: System.Reflection.AssemblyProductAttribute("GatewayPagamento")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GatewayPagamento")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
